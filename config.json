@@ -1,0 +1,50 @@
+{
+  "model": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "jarvis:latest",
+    "connect_timeout": 5.0,
+    "request_timeout": 120.0,
+    "temperature": 0.2,
+    "context_tokens": 4096,
+    "max_response_tokens": 900,
+    "keep_alive": "10m",
+    "history_tokens": 1100,
+    "health_cache_seconds": 15.0
+  },
+  "agent": {
+    "max_steps": 8,
+    "max_step_retries": 2,
+    "max_replans": 1,
+    "operation_timeout": 30.0,
+    "task_timeout": 300.0,
+    "confirmation_ttl": 120.0,
+    "summary_mode": "local",
+    "max_report_chars": 20000
+  },
+  "memory": {
+    "max_messages": 20,
+    "max_chars": 6000,
+    "persist": false
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/actions.jsonl",
+    "echo": false
+  },
+  "ui": {
+    "language": "ru",
+    "user_name": "Дмитрий",
+    "show_plan": true
+  },
+  "workspace": {
+    "dirname": "workspace",
+    "max_file_bytes": 200000
+  },
+  "sites": {
+    "youtube": "https://www.youtube.com",
+    "google": "https://www.google.com",
+    "yandex": "https://ya.ru",
+    "wikipedia": "https://ru.wikipedia.org"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "default_level": "deny",
+  "policies": {
+    "get_time": {
+      "level": "allow",
+      "reason": "чтение локального времени"
+    },
+    "get_date": {
+      "level": "allow",
+      "reason": "чтение локальной даты"
+    },
+    "get_system_info": {
+      "level": "allow",
+      "reason": "локальное чтение характеристик ПК"
+    },
+    "get_disk_usage": {
+      "level": "allow",
+      "reason": "локальное чтение свободного места"
+    },
+    "list_capabilities": {
+      "level": "allow",
+      "reason": "справка о доступных действиях"
+    },
+    "open_calculator": {
+      "level": "allow",
+      "reason": "запуск стандартной программы Windows"
+    },
+    "open_notepad": {
+      "level": "allow",
+      "reason": "запуск стандартной программы Windows"
+    },
+    "open_paint": {
+      "level": "allow",
+      "reason": "запуск стандартной программы Windows"
+    },
+    "open_explorer": {
+      "level": "allow",
+      "reason": "запуск Проводника Windows"
+    },
+    "open_browser": {
+      "level": "allow",
+      "reason": "открытие браузера по умолчанию"
+    },
+    "open_website": {
+      "level": "allow",
+      "reason": "открытие сайта из разрешённого списка"
+    },
+    "create_report": {
+      "level": "allow",
+      "reason": "запись внутри workspace; перезапись существующего файла требует подтверждения"
+    },
+    "create_folder": {
+      "level": "allow",
+      "reason": "создание папки внутри workspace"
+    },
+    "schedule_shutdown": {
+      "level": "confirm",
+      "explicit_ack": true,
+      "reason": "изменение состояния компьютера: запланированное выключение",
+      "risk": "несохранённые данные будут потеряны; принудительное закрытие программ не выполняется"
+    },
+    "cancel_shutdown": {
+      "level": "allow",
+      "reason": "безопасная отмена запланированного выключения"
+    }
+  }
+}

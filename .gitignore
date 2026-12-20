@@ -1,0 +1,30 @@
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Журналы и временные данные
+logs/
+*.log
+
+# Рабочая область агента: содержимое не попадает в репозиторий
+workspace/*
+!workspace/.gitkeep
+
+# Тестовые артефакты
+.pytest_cache/
+.coverage
+htmlcov/
+tmp/
+.tmp/
+
+# Редакторы и ОС
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
